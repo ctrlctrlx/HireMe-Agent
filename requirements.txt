@@ -1,0 +1,5 @@
+fastmcp
+openai
+python-dotenv
+requests
+playwright

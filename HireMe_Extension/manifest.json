@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "HireMe Agent 捕获器",
+  "version": "1.0",
+  "description": "一键提取Boss直聘岗位至本地AI",
+  "permissions": ["activeTab", "scripting"],
+  "host_permissions": [
+    "<all_urls>",
+    "http://localhost:5000/"
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  }
+}

@@ -1,0 +1,25 @@
+# 1. 绝对机密配置（防破产/防盗号）
+.env
+edge_profile/
+edge_stealth_profile/
+.vscode/
+
+# 2. 动态生成的本地数据文件（保护求职隐私）
+collected_jobs.json
+history_jobs.json
+scraper_debug.log
+boss_debug_source.html
+project_structure.txt
+
+# 3. Python 缓存与虚拟环境
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.venv/
+yolo_env/
+
+# 4. 操作系统产生的垃圾文件
+.DS_Store
+Thumbs.db

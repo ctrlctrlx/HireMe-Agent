@@ -1,0 +1,47 @@
+[
+  {
+    "id": "job_001",
+    "title": "端侧AI算法部署工程师",
+    "company": "深圳市云芯智能科技有限公司",
+    "requirements": "1. 熟悉 NCNN/TensorRT/ONNX 等推理框架，有模型量化/剪枝落地经验；2. 精通 C++17，熟悉 ARM NEON / CUDA 算子优化；3. 有 YOLOv8/YOLOv10 端侧部署优化经验优先；4. 了解 Android NDK 或嵌入式 Linux 系统开发者优先。",
+    "salary": "25k-40k·14薪",
+    "education": "本科及以上",
+    "location": "深圳·南山区·科技园",
+    "company_type": "民营企业",
+    "url": "https://www.google.com/search?q=https://www.zhipin.com/job_detail/job_001.html",
+    "experience": "1-3年",
+    "post_date": "2026-02-25",
+    "hr_status": "刚刚活跃",
+    "welfare": "周末双休·七险一金·弹性不打卡·年终奖·免费三餐"
+  },
+  {
+    "id": "job_002",
+    "title": "SLAM算法研究员（视觉/激光）",
+    "company": "广州鹰眼机器人技术股份有限公司",
+    "requirements": "1. 扎实的状态估计理论基础（卡尔曼/图优化/因子图）；2. 熟悉 ORB-SLAM3、LIO-SAM 等开源框架，有二次开发经验；3. 熟练使用 ROS/ROS2，有多传感器融合（LiDAR+IMU+Camera）项目经历；4. 有自动驾驶或具身机器人量产落地经历者优先。",
+    "salary": "30k-50k·16薪",
+    "education": "硕士及以上",
+    "location": "广州·天河区·珠江新城",
+    "company_type": "民营企业",
+    "url": "https://www.google.com/search?q=https://www.zhipin.com/job_detail/job_002.html",
+    "experience": "应届生",
+    "post_date": "2026-02-20",
+    "hr_status": "3日内活跃",
+    "welfare": "六险一金·股票期权·每年调薪·带薪年假15天·弹性工作制"
+  },
+  {
+    "id": "job_003",
+    "title": "多智能体系统算法工程师",
+    "company": "北京元衍科技有限公司",
+    "requirements": "1. 深入理解多智能体强化学习（MARL），有 QMIX/MAPPO 等算法工程化经验；2. 熟悉主流 LLM API（OpenAI / DeepSeek）及 Agent 框架（LangChain/AutoGen/MCP）；3. 熟悉 Python 异步编程（asyncio）；4. 有具身智能或游戏 AI 量产落地经验者优先。",
+    "salary": "20k-35k·13薪",
+    "education": "本科及以上",
+    "location": "北京·海淀区·中关村",
+    "company_type": "民营企业",
+    "url": "https://www.google.com/search?q=https://www.zhipin.com/job_detail/job_003.html",
+    "experience": "2027届实习",
+    "post_date": "2026-02-24",
+    "hr_status": "刚刚活跃",
+    "welfare": "实习转正通道·租房补贴·餐补·年底奖金·团建活动"
+  }
+]
